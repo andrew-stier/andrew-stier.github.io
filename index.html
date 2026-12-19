@@ -104,16 +104,7 @@
         <p class="section-tag">News</p>
         <h2 class="section-h"></h2>
 
-        <ol class="newsfeed">
-          <li>
-            <time datetime="2025-06">Jun 2025</time>
-            <p>“Political identity” perspective paper out in npj Complexity.</p>
-          </li>
-          <li>
-            <time datetime="2024-01">Jan 2024</time>
-            <p>“Implicit racial biases ↓ in larger US cities” published in <em>Nature Communications</em>.</p>
-          </li>
-        </ol>
+        <ol class="newsfeed" id="news-home"></ol>
       </div>
     </section>
 
@@ -142,6 +133,13 @@
   <script src="publications.js"></script>
   <script>
     if (window.renderPublications) renderPublications({ selected: "pub-list-home" });
+  </script>
+
+  <!-- News: data + render (edit news-data.js or use edit.html) -->
+  <script src="news-data.js"></script>
+  <script src="news.js"></script>
+  <script>
+    if (window.renderNews) renderNews("news-home");
   </script>
 
   <!-- Hero simulation: lives rising through time, small city → large city -->

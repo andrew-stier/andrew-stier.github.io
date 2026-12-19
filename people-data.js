@@ -15,7 +15,7 @@ window.PEOPLE = {
     "bio": "Andrew is a Social Psychologist with a background in mathematics, physics, and cognitive neuroscience. Before Booth, Andrew completed his PhD in the psychology department at the University of Chicago and was an Omidyar and Emerging Political Economies postdoctoral fellow at the Santa Fe Institute. Andrew's long-term research goal is to reintegrate explicit models of complex environments into psychological science &mdash; an open challenge since Lewin popularized the idea that behavior is a function of interdependent person and environmental factors.",
     "links": [
       { "label": "CV", "href": "files/cv.pdf" },
-      { "label": "Scholar", "href": "https://scholar.google.com/citations?user=" },
+      { "label": "Scholar", "href": "https://scholar.google.com/citations?user=liZWmbcAAAAJ" },
       { "label": "GitHub", "href": "https://github.com/" }
     ]
   },
