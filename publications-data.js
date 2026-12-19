@@ -7,7 +7,7 @@ window.PUBLICATIONS = [
     "title": "Implicit biases change more slowly in larger cities",
     "authors": "<strong>Stier, A. J.</strong>",
     "venue": "<em>Proceedings of the National Academy of Sciences</em>, 123 (32).",
-    "pdf": "",
+    "pdf": "files/stier-2026-implicit-biases-change-more-slowly-in-larger-cities.pdf",
     "link": "https://doi.org/10.1073/pnas.2514189123",
     "linkLabel": "DOI",
     "type": "journal",
